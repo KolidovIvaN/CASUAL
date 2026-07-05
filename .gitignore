@@ -1,0 +1,50 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+dev_env/
+
+# IDE
+.vscode/
+.idea/
+
+.python-version
+
+# Distribution
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# pytest
+.pytest_cache/
+
+# mypy
+.mypy_cache/
+
+# Ruff
+.ruff_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Models
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Media
+data/
+videos/
+outputs/
+temp/
+
+# Environment
+.env
